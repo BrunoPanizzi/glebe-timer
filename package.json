@@ -4,8 +4,8 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "dev": "bun --watch src/serve-html.ts",
-    "start": "bun src/main.ts",
+    "dev": "bun --port 3333 src/index.html",
+    "cli": "bun src/cli.ts",
     "build": "bun src/build.ts",
     "spacetime:generate": "spacetime generate --lang typescript --out-dir src/spacetime-bindings --module-path spacetimedb"
   },
