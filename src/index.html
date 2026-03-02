@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gleba timer</title>
+    <style>
+      @media (prefers-color-scheme: dark) {
+        body {
+          background-color: #151515;
+          color: #dddddd;
+        }
+      }
+
+      body {
+        min-height: 100dvh;
+        display: grid;
+        grid-template-rows: auto 1fr;
+      }
+
+      footer {
+        text-align: center;
+        font-size: 0.75rem;
+      }
+
+      button {
+        border: none;
+        padding: 1px 4px;
+      }
+
+      button.danger {
+        background-color: red;
+      }
+    </style>
+    <script type="module" src="./script.ts"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Gleba timer</h1>
+    </header>
+
+    <main>
+      <section>
+        <header>
+          <h2>Timers</h2>
+          <ul id="timer-list"></ul>
+          <div id="db-connection-error" hidden>
+            <p>Banco de dados não disponível ☹️.</p>
+          </div>
+        </header>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made with ❤️ by Glebbe Tech</p>
+    </footer>
+  </body>
+</html>
