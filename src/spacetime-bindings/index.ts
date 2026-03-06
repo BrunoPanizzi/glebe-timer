@@ -35,7 +35,6 @@ import {
 
 // Import all reducer arg schemas
 import CreateTimerReducer from "./create_timer_reducer";
-import GetTimerReducer from "./get_timer_reducer";
 import RemoveTimerReducer from "./remove_timer_reducer";
 import ResetTimerReducer from "./reset_timer_reducer";
 
@@ -64,7 +63,6 @@ const tablesSchema = __schema({
 /** The schema information for all reducers in this module. This is defined the same way as the reducers would have been defined in the server, except the body of the reducer is omitted in code generation. */
 const reducersSchema = __reducers(
   __reducerSchema("create_timer", CreateTimerReducer),
-  __reducerSchema("get_timer", GetTimerReducer),
   __reducerSchema("remove_timer", RemoveTimerReducer),
   __reducerSchema("reset_timer", ResetTimerReducer),
 );
